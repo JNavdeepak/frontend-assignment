@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f7f6f1" />
-    <title>Wyrd — Production</title>
+    <title>Wyrd — Unified Business Workspace</title>
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect rx='7' width='32' height='32' fill='%23f5c400'/%3E%3Cpath d='M3 8h5l4 11 4-11h4l-6 17h-5zm13 14 7-14h6l-8 17h-4z'/%3E%3C/svg%3E"
@@ -17,23 +17,15 @@
         }
       } catch {}
     </script>
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
-    <div id="app">
-      <aside id="side" aria-label="Workspace"></aside>
-      <div id="shell">
-        <header id="top"></header>
-        <main id="main" tabindex="-1">
-          <div class="skeleton" role="status" aria-label="Loading jobs"><i></i><i></i><i></i></div>
-          <noscript>Please enable JavaScript to view the studio’s jobs.</noscript>
-        </main>
-      </div>
-      <div id="menu" hidden></div>
-      <div id="tip" role="tooltip" hidden></div>
-    </div>
-    <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
-    <script type="module" src="app.js"></script>
+    <div id="app"></div>
+    <noscript>Please enable JavaScript to view the workspace.</noscript>
+    <script type="module" src="js/app.js"></script>
   </body>
 </html>
